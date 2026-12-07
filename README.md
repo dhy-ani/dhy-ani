@@ -5,7 +5,6 @@
 
 ## dhyani soni
 
-I build AI tools that show their sources, and say *unavailable* instead of making things up.
 
 CS + AI at NJIT (Honors College, May 2027) · Break Through Tech AI Fellow at Cornell Tech · Agentic AI Engineering Intern at TCS
 
